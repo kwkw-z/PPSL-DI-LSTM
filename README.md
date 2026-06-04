@@ -1,4 +1,4 @@
-(2)Installation
+(1)Installation
 Create a new environment, then activate it
 conda create -n mhpihydrodl python=3.10
 conda activate mhpihydrodl
